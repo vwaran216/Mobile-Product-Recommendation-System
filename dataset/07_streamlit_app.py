@@ -7,8 +7,8 @@ BASE_DIR = os.path.dirname(
     os.path.dirname(os.path.abspath(__file__))
 )
 
-DATA_PATH = os.path.join(
-    BASE_DIR, "mobile_reviews_cleaned.csv"
+DATA_PATH = os.path.abspath(
+    os.path.join(BASE_DIR, "mobile_reviews_cleaned.csv")
 )
 
 # PAGE CONFIGURATION
