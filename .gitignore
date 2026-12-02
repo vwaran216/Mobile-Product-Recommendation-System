@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+
+dataset/*.csv
+dataset/*.xlsx
+
+models/
+mobile_reviews_cleaned.csv
